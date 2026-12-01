@@ -167,6 +167,21 @@ Teaching machines to identify and locate objects in visual data. I prepare and a
 <tr>
 <td colspan="2" valign="top">
 
+### 🛣️ [detbench: Road Damage Detector Benchmark](https://github.com/Miaoricle/detbench)
+
+<img src="https://img.shields.io/badge/research_side_project_%C2%B7_public_repo-94E2D5?style=flat-square" alt="research side project · public repo" />
+
+Four detectors (**YOLO11n, YOLO11s, RT-DETR-L, Faster R-CNN**) trained on RDD2022 road damage and scored by one shared COCO evaluator, with an error breakdown and laptop GPU/CPU latency. YOLO11n came within 0.007 mAP of RT-DETR-L at about 5x the speed; the write-up covers where all four fail, including label noise.
+
+`Python` `PyTorch` `Ultralytics` `torchvision` `pycocotools` `pytest`
+
+<a href="https://github.com/Miaoricle/detbench"><img src="https://img.shields.io/badge/view_repo-1E1E2E?style=flat-square&logo=github&logoColor=CDD6F4" alt="View repo" /></a>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
 ### 🚁 Real-Time Hand Gesture Recognition UAVs Control Using Long Short-Term Memory (LSTM)
 
 <img src="https://img.shields.io/badge/research_paper_%C2%B7_co--author_%C2%B7_international_conference%2C_Nov_2026-B4BEFE?style=flat-square" alt="research paper · co-author · international conference, Nov 2026" />
