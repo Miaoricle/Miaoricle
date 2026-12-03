@@ -171,9 +171,9 @@ Teaching machines to identify and locate objects in visual data. I prepare and a
 
 <img src="https://img.shields.io/badge/research_side_project_%C2%B7_public_repo-94E2D5?style=flat-square" alt="research side project · public repo" />
 
-Four detectors (**YOLO11n, YOLO11s, RT-DETR-L, Faster R-CNN**) trained on RDD2022 road damage and scored by one shared COCO evaluator, with an error breakdown and laptop GPU/CPU latency. YOLO11n came within 0.007 mAP of RT-DETR-L at about 5x the speed; the write-up covers where all four fail, including label noise.
+Four detectors (**YOLO11n, YOLO11s, RT-DETR-L, Faster R-CNN**) trained on RDD2022 road damage and scored by one shared COCO evaluator, with an error breakdown and laptop GPU/CPU latency. YOLO11n came within 0.007 mAP of RT-DETR-L at about 5x the speed. Exported to **TensorRT** it runs 2x faster on the GPU with no accuracy loss, and **OpenVINO INT8** gets it to about 60 FPS on a laptop CPU.
 
-`Python` `PyTorch` `Ultralytics` `torchvision` `pycocotools` `pytest`
+`Python` `PyTorch` `Ultralytics` `TensorRT` `OpenVINO` `ONNX Runtime` `pytest`
 
 <a href="https://github.com/Miaoricle/detbench"><img src="https://img.shields.io/badge/view_repo-1E1E2E?style=flat-square&logo=github&logoColor=CDD6F4" alt="View repo" /></a>
 
