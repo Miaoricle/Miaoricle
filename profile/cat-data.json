@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-02T02:28:10Z",
+  "generated_at": "2026-12-03T07:19:59Z",
   "login": "Miaoricle",
   "calendar": {
-    "total": 87,
+    "total": 91,
     "weeks": [
       [
         {
@@ -1579,20 +1579,24 @@
         },
         {
           "d": "2026-12-02",
-          "c": 0
+          "c": 2
+        },
+        {
+          "d": "2026-12-03",
+          "c": 2
         }
       ]
     ]
   },
   "stats": {
-    "today": "2026-12-02",
-    "total_all_time": 87,
+    "today": "2026-12-03",
+    "total_all_time": 91,
     "first_date": "2026-04-29",
-    "last_active": "2026-12-01",
+    "last_active": "2026-12-03",
     "current_streak": {
-      "len": 1,
+      "len": 3,
       "start": "2026-12-01",
-      "end": "2026-12-01"
+      "end": "2026-12-03"
     },
     "longest_streak": {
       "len": 6,
@@ -1600,13 +1604,13 @@
       "end": "2026-11-27"
     },
     "last7": [
-      4,
       3,
       0,
       1,
       0,
       3,
-      0
+      2,
+      2
     ],
     "week_total": 11,
     "best_day": {
